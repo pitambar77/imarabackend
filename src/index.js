@@ -43,7 +43,7 @@ import enquiryformpageRoutes from "./routes/enquiryformpageRoutes/enquiryformpag
 import tanzniaTailormadeSafariRoutes from "./routes/landingpageRoutes/tanzaniaTailormadeSafariRoutes.js"
 import specialformRoutes from "./routes/landingpageRoutes/specialformRoutes.js"
 import kilimanjaroRoutes from "./routes/landingpageRoutes/kilimanjaroRoutes.js"
-
+import tanzaniaSpecialOfferInRoutes from "./routes/landingpageRoutes/tanzaniaSpecialOfferInRoutes.js"
 
 dotenv.config();
 const app = express();
@@ -76,6 +76,7 @@ app.use("/api/kiliform", kiliformRoutes);
 app.use("/api/safariform", safariformRoutes);
 app.use("/api/special-offers", specialformRoutes);
 app.use("/api/kilimanjaro-quote", kilimanjaroRoutes);
+app.use("/api/tanzania-special-offer-in", tanzaniaSpecialOfferInRoutes);
 
 app.use("/api/tanzania-tailormade-safari", tanzniaTailormadeSafariRoutes);
 app.use("/api/seo", seoRoutes);
