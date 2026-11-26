@@ -198,7 +198,7 @@ const sendTanzaniaSpecialOfferIn = async (req, res) => {
             Travel_Year: travelYear,
 
             // Existing working CRM field
-            Lead_Source: "Tanzania Safari Quote",
+            Lead_Source: "Tanzania Special Offers - In",
 
             // WhatsApp marketing opt-in
             Consent: String(whatsapp_optin).toLowerCase() === "yes",
